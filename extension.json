@@ -1,0 +1,13 @@
+{
+  "name": "XN297L Analyzer",
+  "apiVersion": "1.0.0",
+  "author": "Sawyer Shepherd",
+  "version": "0.0.1",
+  "description": "SPI protocol decoder for XN297L/XN297LBW 2.4GHz transceiver (based on XN297L datasheet v4.8)",
+  "extensions": {
+    "XN297LBW Analyzer": {
+      "type": "HighLevelAnalyzer",
+      "entryPoint": "HighLevelAnalyzer.Hla"
+    }
+  }
+}
